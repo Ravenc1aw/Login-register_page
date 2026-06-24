@@ -1,0 +1,141 @@
+:root {
+    --blue: #38bdf8;
+    --green: rgba(38, 175, 0, 0.919);
+    --grey: rgba(255, 255, 255, 0.2);
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, Arial, Helvetica, sans-serif;
+}
+
+body{
+    background: var(--grey);
+    background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url(images/boring.jpg);
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    color: white;
+}
+
+.form-card{
+    background: var(--grey);
+    border-radius: 2rem;
+    padding: 35px 25px;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    box-shadow: 0 0px 25px -5px rgba(255, 252, 252, 0.9);
+    width: 100%;
+    max-width: 430px;
+    border: 1px solid var(--grey);
+}
+
+h1{
+    font-size: 2.5rem;
+    font-weight: 750;
+    margin-bottom: 0.5rem;
+}
+
+.subtitle{
+    font-size: 0.9rem;
+    color: #e4f0ff;
+    margin-bottom: 30px;
+}
+
+.input-group{
+    margin-bottom: 20px;
+}
+
+label{
+    display: block;
+    font-size: 15px;
+    font-weight: 500;
+    margin-bottom: 8px;
+}
+
+.password-container{
+    position: relative;
+    width: 100%;
+}
+input{
+    width: 100%;
+    padding: 12px 16px;
+    background: transparent;
+    border: 1px solid var(--grey);
+    border-radius: 0.6rem;
+    transition: all 0.3s ease;
+    font-size: 15px;
+    color: black;
+}
+
+.password-container input{
+    padding-right: 45px;
+}
+
+input::placeholder{
+    color: var(--grey);
+}
+input:focus{
+    outline: none;
+    background: white;
+    border-color: var(--blue);
+    color: #0f172a;
+}
+
+#toggle-password-btn{
+    position: absolute;
+    right: 14px;
+    top: 50%;
+    background: none;
+    transform: translateY(-50%);
+    border: none;
+    color: rgb(213, 212, 212);
+    cursor: pointer;
+    width: auto;
+    padding: 0;
+    box-shadow: none;
+}
+
+input:focus + #toggle-password-btn {
+    color: #0f172a;
+}
+.submit-btn{
+    width: 100%;
+    padding: 12px;
+    border: 2px solid var(--green);
+    box-shadow: 0 0 10px var(--green);
+    border-radius: 1rem;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 1.1rem;
+    background: var(--green);
+    color: white;
+    transition: background 0.3s ease;
+}
+
+.submit-btn:hover{
+    box-shadow: 0 0 6rem greenyellow;
+    transform: scale(1.07);
+}
+
+.switch-page{
+    margin-top: 2rem;
+    text-align: center;
+    font-size: 14px;
+    color: #e4f0ff;
+}
+
+.switch-page a{
+    color: #0458e9;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.switch-page a:hover{
+    text-decoration: underline;
+}

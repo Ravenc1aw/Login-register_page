@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Register</title>
+    <link rel="stylesheet" href="style2.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <div class="form-card">
+      <h1>Create an Account</h1>
+      <p class="subtitle">Please fill out the form to sign up</p>
+
+      <form action="" method="POST">
+        <!--Full Name-->
+        <div class="input-group">
+          <label for="fullName">Full Name</label>
+          <input
+            type="text"
+            name="fullName"
+            id="full-name"
+            placeholder="Joe Davis"
+          />
+        </div>
+
+        <!--Username-->
+        <div class="input-group">
+          <label for="user-name">Username</label>
+          <input
+            type="text"
+            name="username"
+            id="user-name"
+            placeholder="user_123"
+          />
+        </div>
+
+        <!--Email-->
+        <div class="input-group">
+          <label for="user-email">Email</label>
+          <input
+            type="email"
+            name="email"
+            id="user-email"
+            placeholder="user@gmail.com"
+          />
+        </div>
+
+        <!--Password-->
+        <div class="input-group">
+          <label for="user-password">Password</label>
+          <div class="password-container">
+            <input
+              type="password"
+              name="password"
+              id="user-password"
+              placeholder="********"
+            />
+
+            <button
+              type="button"
+              id="toggle-password-btn"
+              onclick="togglePasswordVisibility('user-password', 'main-eye')"
+            >
+              <i class="fa-solid fa-eye" id="user-password"></i>
+            </button>
+          </div>
+        </div>
+
+        <!--Confirm Password-->
+        <div class="input-group">
+          <label for="confirm-password">Confirm Password</label>
+          <div class="password-container">
+            <input
+              type="password"
+              name="password"
+              id="confirm-password"
+              placeholder="********"
+            />
+
+            <button
+              type="button"
+              id="toggle-password-btn"
+              onclick="
+                togglePasswordVisibility('confirm-password', 'confirm-eye')
+              "
+            >
+              <i class="fa-solid fa-eye" id="confirm-eye"></i>
+            </button>
+          </div>
+        </div>
+
+        <button id="submit" class="submit-btn">Register</button>
+
+        <p class="switch-page">
+          Already have an account? <a href="login.html">Log in here</a>
+        </p>
+      </form>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

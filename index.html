@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <div class="form-card">
+      <h1>Sign In</h1>
+      <p class="subtitle">Please Log in to access your account</p>
+
+      <form action="">
+        <!--Username input-->
+        <div class="input-group">
+          <label for="user-name">Username</label>
+          <input
+            type="text"
+            id="user-name"
+            name="username"
+            placeholder="user_123"
+            required
+          />
+        </div>
+
+        <!--Password input-->
+        <div class="input-group">
+          <label for="user-password">Password</label>
+          <div class="password-container">
+            <input
+              type="password"
+              id="user-password"
+              name="password"
+              placeholder="********"
+              required
+            />
+            <button
+              type="button"
+              id="toggle-password-btn"
+              onclick="togglePasswordVisibility('user-password', 'eye-icon')"
+            >
+              <i class="fa-solid fa-eye" id="eye-icon"></i>
+            </button>
+          </div>
+        </div>
+
+        <!--Submit button-->
+        <button id="submit" class="submit-btn">Login</button>
+      </form>
+
+      <p class="switch-page">
+        Don't have an account yet? <a href="register.html">Register here</a>
+      </p>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
